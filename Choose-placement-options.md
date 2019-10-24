@@ -12,4 +12,6 @@ _NOTE: Using this option requires some confidence in your printer and is NOT sug
 
 If you are using a cutting machine, you can set up a [[cut template]] - printathome will then correctly place the template and create SVG files for you to send to your cutter.
 
+To ensure the sides of your images do not touch (cuts that intersect with eachother can confuse cutters), you should use the **--distribute** and **--nooverlap** parameters.
+
 Next, are [[layout options]].
