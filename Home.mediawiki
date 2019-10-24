@@ -1,0 +1,8 @@
+# Print At Home
+
+Print At Home is a Python tool used in to prepare cards or other tokens when printing Print-At-Home card games, or creating prototype board games.
+
+The tool is currently command-line driven (there is no pretty user-interface), but it is designed to run on web-servers to create games specifically for users printing needs.
+
+
+[[Installing PrintAtHome]]
