@@ -9,4 +9,4 @@ The tool is currently command-line driven (there is no pretty user-interface), b
 
 [[Example Usage]]
 
-[[Command-Line Parameters]]
+[[Example command lines]]
