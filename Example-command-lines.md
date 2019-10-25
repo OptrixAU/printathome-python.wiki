@@ -8,11 +8,11 @@
 
 ## Cards that will be printed double-sided and cut by hand
 
-**printathome.py MyDeckName --backs --cutlines**
+**printathome.py MyDeckName --cutlines**
 
 ## Cards that will be printed on real card-stock (example includes BoardGamesMaker Poker sizing)
 
-**printathome.py MyDeckName --backs --stretchtofit --paperwidth=822 --paperheight=1122 --units=px**
+**printathome.py MyDeckName --resize --paperwidth=822 --paperheight=1122 --units=px**
 
 ## Standees to be used in RPG or table-top games
 
