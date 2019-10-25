@@ -2,6 +2,8 @@
 
 First, ensure you have Python 2.7 or above installed (this script was developed on Python 3.7, but should be backwards compatible)
 
+If you don't have it installed already, you can download it here - [[https://www.python.org/downloads/]]
+
 ## Install the Python Image Library (Pillow)
 
 Next, install the Pillow module.
