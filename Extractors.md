@@ -27,6 +27,6 @@ You can copy the 'rect' section as many times as you need, adjusting the 'x', 'y
 
 ## Backs
 
-In most cases, your card backs won't be in quite the same order as your fronts, because they are mirrored across the Y axis (ie. the card on the _left_ of your front image has the back from the _right_ of your back image). In these cases, you'll need to make **two** extraction images.
+In most cases, your card backs won't be in quite the same order as your fronts, because they are mirrored across the X axis (ie. the card on the _left_ of your front image has the back from the _right_ of your back image). In these cases, you'll need to make **two** extraction images.
 
 Create a file named **extractor[back].svg**. This is normally a copy of your normal extractor.svg file, but with the order of the _rect_ elements changed around.
