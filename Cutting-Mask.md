@@ -1,6 +1,6 @@
 Some players and designers have access to cutters, which work very much like printers, but instead of adding _colour_ to the paper, they _cut_ the paper instead.
 
-Cutting masks are often used on cards that use a [[mask]].
+Cutting masks are often used on cards that use a [[mask|masks]].
 
 ## Getting Started
 
