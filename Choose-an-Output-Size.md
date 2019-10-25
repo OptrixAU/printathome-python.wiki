@@ -8,6 +8,24 @@ The cheapest size to print is 4x6, the most common photo print size. However, wh
 
 4x6 is the default value for printathome.
 
+## Printing Professionally
+If you're sending your own game to a printing service (such as TheGameCrafter or BoardGameMaker, for example), you'll need to have your images in a specific size. 
+
+The **--resize** parameter stops trying to fit many cards to a page, and instead fits each card to one page. You can then combine it with the paper size options to create a card in the right size and shape.
+
+For example, the following prints a poker card suitable for BoardGameMaker (822x1122)
+
+```
+--resize=fill --paperwidth=822 --paperheight=1122 --units=px
+```
+
+While this produces one for TheGameCrafter (825x1125)
+
+```
+--resize=fill --paperwidth=825 --paperheight=1125 --units=px
+```
+
+
 ## Other Options
 
 Alternatively, the following paper sizes are also supported...
