@@ -1,6 +1,6 @@
 ### A simple deck of cards with no backs, printed at home on A4 paper, to be cut by hand
 
-``printathome.py MyDeckName --topedge --leftedge --cutlines --paper=A4``
+``printathome.py MyDeckName --topedge --leftedge --cutlines --paper=A4 --nobacks``
 
 ### Folded (front & back) cards that will be trimmed with an automatic cutter
 
