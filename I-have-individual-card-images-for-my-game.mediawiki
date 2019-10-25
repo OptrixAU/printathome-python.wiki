@@ -1,6 +1,6 @@
 ===Creating a Deck===
 
-To begin creating a deck of cards, create an empty folder in the same directory that you installed //printathome//. Give it a descriptive name, but avoid spaces (the program works with spaces, it's just irritating to put quotes in all the time!)
+To begin creating a deck of cards, create an empty folder in the same directory that you installed printathome. Give it a descriptive name, but avoid spaces (the program works with spaces, it's just irritating to put quotes in all the time!)
 
 Next, copy each of your card [[Image file formats|image files]] into the folder. These should all be the same size.
 
