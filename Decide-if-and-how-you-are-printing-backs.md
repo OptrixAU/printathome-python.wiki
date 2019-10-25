@@ -1,5 +1,9 @@
 You won't always want to print backs on your cards (many print-at-home games don't need them), but when you do, there are several options for exactly how you can do it.
 
+## No Backs
+
+Use the **--nobacks** parameter if you want to prevent backs from being printed all-together. Note that while some games (such as _Agent Decker_) really don't need card backs, other games actually require them.
+
 ## Double-Sided Printing
 
 If you are going to print on both sides of your paper, you can use the **--backs** parameter. This will generate extra images for the backs of each of your cards.
