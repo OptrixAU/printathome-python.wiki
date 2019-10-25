@@ -1,10 +1,8 @@
 ## Prepping the Folder
 
-To begin creating a deck of cards, create an empty folder in the same directory that you installed printathome. Give it a descriptive name, but avoid spaces (the program works with spaces, it's just irritating to put quotes in all the time!)
+To begin creating a set of standees, create an empty folder in the same directory that you installed printathome. Give it a descriptive name, but avoid spaces (the program works with spaces, it's just irritating to put quotes in all the time!)
 
-Next, copy each of your card image files into the folder. These should all be the same size.
-
-There are far fewer options needed for standees - you simply need the following command...
+Next, copy each of your standee image files into the folder. These should all be the same size.
 
 ## Use Standee Properties
 
