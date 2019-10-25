@@ -9,3 +9,11 @@ Using a mask, you can choose a region of the image that you **don't** want to co
 Along with a mask, you'll often use a **deck.ini** file, to specify how much [[overlap]] to give each of your cards. This way, the space your mask removes can be reclaimed and your artwork pressed tightly against its neighbours and the card backs.
 
 ## How do I make a mask?
+
+You create a mask using image editing tools - editors like Photoshop, Illustrator, Inkscape or Gimp.
+
+Mask images contain black areas for areas that should **not** be shown, and white areas for places that **should** be shown. You can also use levels of grey to soften your edges.
+
+The mask is then applied to every card as it gets added to your final images.
+
+<img src="https://github.com/OptrixAU/printathome-python/blob/master/Sample/Mask.jpg?raw=true" alt="drawing" width="200" float="right" style="float: right"/><br/>
